@@ -1,0 +1,5 @@
+{
+  "name": "Vahhan",
+  "description": "A ride-hailing application similar to Rapido, allowing users to book various types of rides. This app uses Gemini to generate fun, creative descriptions for drivers and their vehicles.",
+  "requestFramePermissions": []
+}
